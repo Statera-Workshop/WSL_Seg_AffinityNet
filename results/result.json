@@ -1,0 +1,17 @@
+{
+ "name": "wsl_affinitynet",
+ "group": "WSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, mIoU above the most-frequent-class reference",
+ "metric": "val mIoU (19 classes)",
+ "value": 0.0867,
+ "chance": 0.0182,
+ "first10_loss": 0.32084,
+ "last10_loss": 0.12449,
+ "gpu_h": 0.015,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-22 10:37",
+ "notes": "AffinityNet (Ahn & Kwak 2018): CAM seeds (> 0.5 confident, < 0.2 / between ignored), affinity net (128-d features, a = exp(-L1)), pairs within radius 4 at 1/8 resolution, balanced loss, random walk (beta 8, 8 iterations) of the CAM; pseudo masks: 0.836 of pixels labelled, mIoU on them 0.072; 5027 train / 2981 val frames, 1500 steps (first stage); seed 777"
+}
